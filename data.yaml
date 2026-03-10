@@ -1,0 +1,56 @@
+train: ../datasets/images/train
+val: ../datasets/images/val
+nc: 52
+names:
+  0: W.224 - Pedestrian Crossing
+  1: W.205c - Equal-level Intersection
+  2: P.102 - No Entry
+  3: R.302a - Right Turn Only
+  4: W.205a - Intersection
+  5: W.207 - Intersection with a non-priority road
+  6: W.201a - Danger zone on the left
+  7: P.123a - No Left Turn
+  8: I.434a - Bus Stop
+  9: R.303 - Roundabout
+  10: P.130 - No Stopping and No Parking
+  11: I.409 - U-Turn Allowed
+  12: R.415a - Lane Allocation
+  13: W.245a - Slow Down
+  14: P.106a*Xe tải - No Trucks Allowed
+  15: W.203c - Narrow Road on the Right
+  16: P.117* - Height Limit
+  17: P.124a* - No U-Turn
+  18: P.107 - No Passenger Cars and Trucks
+  19: P.124d - No U-Turn and No Right Turn
+  20: P.103a - No Cars Allowed
+  21: W.203b - Narrow Road on the Left
+  22: W.221b - Uneven Road
+  23: P.111 - No Two or Three-wheeled Vehicles
+  24: P.129 - Customs Checkpoint
+  25: S.505a*Xe máy - Motorcycles Only
+  26: W.246a - Obstacle on the Road
+  27: W.225 - Children Present
+  28: S.505a*Xe tải và công - Trucks and Containers
+  29: P.104 - No Motorcycles Allowed
+  30: S.505a*Xe tải - Trucks Only
+  31: Camera - Road with Surveillance Camera
+  32: P.123b - No Right Turn
+  33: W.202b - Double curve first to right
+  34: B.8a - No Containers Allowed
+  35: P.137 - No Left or Right Turn
+  36: P.139 - No Straight and Right Turn
+  37: W.205b - Intersection with T-Junction
+  38: P.127*50 - Speed limit (50km/h)
+  39: P.127*60 - Speed limit (60km/h)
+  40: P.127*80 - Speed limit (80km/h)
+  41: P.127*40 - Speed limit (40km/h)
+  42: R.301e - Left Turn
+  43: W.239b* - Low Clearance
+  44: W.233 - Other Danger
+  45: I.407a - One-way street
+  46: P.131a - No Parking
+  47: P.124b1 - No U-Turn for Cars
+  48: W.210 - Level Crossing with Barriers
+  49: P.124c - No U-Turn and No Left Turn
+  50: W.201b - Danger zone on the right
+  51: 'W.246c - Warning: Obstacle ahead - pass on the right'
